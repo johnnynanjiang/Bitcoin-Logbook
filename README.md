@@ -1,5 +1,20 @@
 # Bitcoin Logbook: free Bitcoin DCA calculator and a real Bitcoin investment journal
 
+**Story**
+
+I've been investing in Bitcoin since 2019, and have come across various strategies, and since been working to find out the one most suitable for myself and optimising capital effeciency of it.
+
+I had discussions with Bitcoin investors on BitcoinTalk.org, and observed how different people do it differently.
+
+The purpose of this website is to help people (you and me)
+
+- Understand how decipline and patience work for Bitcoin investment for long term
+- By comparing various strategies (such as DCAs and Lump Sum), demonstrate their pros and cons, cost and return, risks and gains, then you could see if they fit your situation and preference or not
+
+The code and data is all open source, help and contribution are welcome
+
+---
+
 **Website: [bitcoinlogbook.com](https://bitcoinlogbook.com/)** · **Free calculator: [Bitcoin DCA Calculator](https://bitcoinlogbook.com/apps/bitcoin-dca-calculator/)** · [Blog](https://bitcoinlogbook.com/blog/) · [FAQ](https://bitcoinlogbook.com/faq/)
 
 Bitcoin Logbook is a free Bitcoin DCA (dollar-cost averaging) calculator with every daily BTC/USD close since 18 July 2010, plus an open journal of 18 real Bitcoin trades with a reported net profit of **+$4,629.81 (+20.05% ROI)** on $23,000 of capital, with no leverage.
