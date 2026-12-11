@@ -5,11 +5,11 @@
   "sourceUrl": "https://coinmetrics.io/community-network-data/",
   "license": "CC BY-NC 4.0",
   "firstDate": "2010-07-18",
-  "lastDate": "2026-12-09",
-  "rows": 5989,
-  "lastClose": 50439.55532,
-  "generatedAt": "2026-12-10T14:27:35+00:00",
-  "sha256": "82ce1a8498b8e13236fe270dbb486673d3bdba169fa57bb12b54f07ffc0ba14a",
+  "lastDate": "2026-12-10",
+  "rows": 5990,
+  "lastClose": 47010.35601,
+  "generatedAt": "2026-12-11T15:02:02+00:00",
+  "sha256": "9d67b47419de21df60963f03df7d4bb064b0854bbe1f36334c4630745cf5261f",
   "crossCheck": {
     "reference": "Coinbase Exchange BTC-USD daily close",
     "maxDiffPct": 0.604
